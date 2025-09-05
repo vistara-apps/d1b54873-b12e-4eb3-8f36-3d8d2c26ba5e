@@ -10,7 +10,11 @@ export const metadata: Metadata = {
   description: 'Learn, Share, and Grow Together - Community-driven learning platform',
   keywords: ['learning', 'education', 'community', 'collaboration', 'base', 'blockchain'],
   authors: [{ name: 'EduVibe Connect' }],
-  viewport: 'width=device-width, initial-scale=1',
+};
+
+export const viewport = {
+  width: 'device-width',
+  initialScale: 1,
 };
 
 export default function RootLayout({
