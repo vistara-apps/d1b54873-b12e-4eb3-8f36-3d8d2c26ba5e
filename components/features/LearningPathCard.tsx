@@ -19,15 +19,20 @@ export function LearningPathCard({ path, onEnroll }: LearningPathCardProps) {
   };
 
   return (
-    <Card className="p-6 hover:bg-surface/60 transition-all duration-200">
+    <Card 
+      padding="lg" 
+      hover 
+      interactive
+      className="group"
+    >
       <div className="space-y-4">
         {/* Header */}
         <div className="flex items-start justify-between">
           <div className="flex-1">
-            <h3 className="text-xl font-semibold text-text-primary mb-2">
+            <h3 className="text-xl font-semibold text-text-primary mb-2 group-hover:text-primary transition-colors duration-200">
               {path.title}
             </h3>
-            <p className="text-text-secondary text-sm leading-relaxed">
+            <p className="text-text-secondary text-sm leading-relaxed text-balance">
               {path.description}
             </p>
           </div>
@@ -36,7 +41,7 @@ export function LearningPathCard({ path, onEnroll }: LearningPathCardProps) {
         {/* Tags */}
         <div className="flex flex-wrap gap-2">
           <Tag variant="outline">{path.skill}</Tag>
-          <span className={`inline-flex items-center px-3 py-1 rounded-full text-sm font-medium ${difficultyColors[path.difficulty]}`}>
+          <span className={`inline-flex items-center px-3 py-1 rounded-full text-sm font-medium transition-all duration-200 ${difficultyColors[path.difficulty]}`}>
             {path.difficulty}
           </span>
         </div>
@@ -60,9 +65,10 @@ export function LearningPathCard({ path, onEnroll }: LearningPathCardProps) {
         {/* Action */}
         <Button 
           variant="primary" 
-          size="sm"
+          size="md"
           onClick={() => onEnroll?.(path.pathId)}
-          className="w-full"
+          fullWidth
+          className="group-hover:shadow-button-hover transition-all duration-200"
         >
           Start Learning
         </Button>
