@@ -7,7 +7,7 @@ import { Button } from '@/components/ui/Button';
 import { Avatar } from '@/components/ui/Avatar';
 import { Tag } from '@/components/ui/Tag';
 import { ConnectWallet, Wallet } from '@coinbase/onchainkit/wallet';
-import { Name, Identity } from '@coinbase/onchainkit/identity';
+import { Name, Identity, Avatar as OnchainAvatar } from '@coinbase/onchainkit/identity';
 import { Settings2, Award, BookOpen, Users, TrendingUp } from 'lucide-react';
 
 export default function ProfilePage() {
@@ -101,7 +101,10 @@ export default function ProfilePage() {
             </h3>
             <Wallet>
               <ConnectWallet>
-                <Identity />
+                <Identity>
+                  <OnchainAvatar />
+                  <Name />
+                </Identity>
               </ConnectWallet>
             </Wallet>
           </div>
