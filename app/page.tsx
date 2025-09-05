@@ -169,6 +169,35 @@ export default function HomePage() {
             </Button>
           </div>
         </section>
+
+        {/* x402 Payment Demo */}
+        <section className="space-y-4">
+          <h2 className="text-xl font-semibold text-text-primary">
+            💳 Payment Features
+          </h2>
+          
+          <Card className="p-4 bg-gradient-to-r from-primary/10 to-accent/10 border-primary/20">
+            <div className="flex items-center gap-3 mb-3">
+              <div className="w-10 h-10 bg-primary/20 rounded-lg flex items-center justify-center">
+                <span className="text-primary font-bold">x402</span>
+              </div>
+              <div>
+                <h3 className="font-semibold text-text-primary">Internet-Native Payments</h3>
+                <p className="text-sm text-text-secondary">
+                  Test USDC payments on Base with the x402 protocol
+                </p>
+              </div>
+            </div>
+            
+            <Button 
+              variant="primary" 
+              className="w-full"
+              onClick={() => window.location.href = '/payments'}
+            >
+              Try x402 Payment Demo
+            </Button>
+          </Card>
+        </section>
       </div>
     </AppShell>
   );

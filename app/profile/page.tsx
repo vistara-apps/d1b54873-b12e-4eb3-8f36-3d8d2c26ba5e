@@ -101,7 +101,9 @@ export default function ProfilePage() {
             </h3>
             <Wallet>
               <ConnectWallet>
-                <Identity />
+                <Identity>
+                  <Name />
+                </Identity>
               </ConnectWallet>
             </Wallet>
           </div>
