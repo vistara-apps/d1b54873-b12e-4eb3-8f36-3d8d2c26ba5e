@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "EduVibe Connect",
+    "subtitle": "Built with Zara",
+    "description": "EduVibe Connect is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://d1b54873b12e4eb38f363d8d2c26ba5e-ezu5.vercel.app",
+    "splashImageUrl": "https://d1b54873b12e4eb38f363d8d2c26ba5e-ezu5.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://d1b54873b12e4eb38f363d8d2c26ba5e-ezu5.vercel.app/image.png",
+    "tagline": "EduVibe Connect",
+    "screenshotUrls": [
+      "https://d1b54873b12e4eb38f363d8d2c26ba5e-ezu5.vercel.app/screenshot.png",
+      "https://d1b54873b12e4eb38f363d8d2c26ba5e-ezu5.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://d1b54873b12e4eb38f363d8d2c26ba5e-ezu5.vercel.app/api/webhook"
+  }
+}
