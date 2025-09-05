@@ -76,24 +76,27 @@ export default function HomePage() {
         </div>
 
         {/* Search */}
-        <div className="relative">
-          <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-text-secondary" />
-          <Input
-            type="search"
-            placeholder="Search learning paths, topics, or ask questions..."
-            value={searchQuery}
-            onChange={setSearchQuery}
-            className="pl-10"
-          />
-        </div>
+        <Input
+          type="search"
+          placeholder="Search learning paths, topics, or ask questions..."
+          value={searchQuery}
+          onChange={setSearchQuery}
+          leftIcon={<Search className="w-5 h-5" />}
+          size="lg"
+        />
 
         {/* Stats Grid */}
         <div className="grid grid-cols-2 gap-4">
           {stats.map((stat) => {
             const Icon = stat.icon;
             return (
-              <Card key={stat.label} className="p-4 text-center">
-                <Icon className={`w-6 h-6 mx-auto mb-2 ${stat.color}`} />
+              <Card 
+                key={stat.label} 
+                padding="md" 
+                hover 
+                className="text-center group"
+              >
+                <Icon className={`w-6 h-6 mx-auto mb-2 transition-colors duration-200 ${stat.color} group-hover:scale-110`} />
                 <div className="text-2xl font-bold text-text-primary mb-1">
                   {stat.value}
                 </div>
@@ -158,13 +161,19 @@ export default function HomePage() {
           </h2>
           
           <div className="grid grid-cols-2 gap-4">
-            <Button variant="primary" className="h-16 flex flex-col items-center justify-center gap-2">
-              <MessageSquare className="w-5 h-5" />
+            <Button 
+              variant="primary" 
+              className="h-16 flex-col gap-2"
+              leftIcon={<MessageSquare className="w-5 h-5" />}
+            >
               <span className="text-sm">Ask Question</span>
             </Button>
             
-            <Button variant="secondary" className="h-16 flex flex-col items-center justify-center gap-2">
-              <Award className="w-5 h-5" />
+            <Button 
+              variant="secondary" 
+              className="h-16 flex-col gap-2"
+              leftIcon={<Award className="w-5 h-5" />}
+            >
               <span className="text-sm">Submit Project</span>
             </Button>
           </div>
